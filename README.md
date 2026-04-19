@@ -10,3 +10,6 @@ As the race strategist, you must develop a program that generates the actions th
 • Target speed on straights 
 • When to brake along straights 
 • When to take a pit stop to change tyres and/or refuel
+
+
+This was a collaboration hackathon. Me and Siyabonga cam with the solution.
