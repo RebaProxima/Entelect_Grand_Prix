@@ -12,4 +12,7 @@ As the race strategist, you must develop a program that generates the actions th
 • When to take a pit stop to change tyres and/or refuel
 
 
-This was a collaboration hackathon. Me and Siyabonga cam with the solution.
+This was a collaboration hackathon. Me and Siyabonga came with the solution.
+
+Resources
+Maven from Java
